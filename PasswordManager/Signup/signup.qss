@@ -1,0 +1,77 @@
+/* ============================= SIGNUP PAGE ============================= */
+
+/* signup page background */
+QWidget#SignupPage {
+    background-color: #f5f5f7;
+}
+
+/* signup card */
+QWidget#SignupPage QFrame#signupContainer {
+    background-color: #ffffff;
+    border-radius: 14px;
+    border: 1px solid #e5e7eb;
+}
+
+/* signup title */
+QWidget#SignupPage QLabel#lblSignupTitle {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+/* signup labels */
+QWidget#SignupPage QLabel {
+    font-size: 15px;
+    font-weight: 500;
+    color: #374151;
+}
+
+/* signup input fields */
+QWidget#SignupPage QLineEdit {
+    background-color: #ffffff;
+    border: 1.5px solid #d1d5db;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 15px;
+    color: #111827;
+}
+
+QWidget#SignupPage QLineEdit:hover {
+    border-color: #9ca3af;
+}
+
+QWidget#SignupPage QLineEdit:focus {
+    border-color: #48bb78;
+}
+
+/* create account button */
+QWidget#SignupPage QPushButton#btnCreateAccount {
+    background-color: #48bb78;
+    color: white;
+    border-radius: 28px;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+QWidget#SignupPage QPushButton#btnCreateAccount:hover {
+    background-color: #38a169;
+}
+
+QWidget#SignupPage QPushButton#btnCreateAccount:pressed {
+    background-color: #2f855a;
+}
+
+/* back to login button */
+QWidget#SignupPage QPushButton#btnBackToLogin {
+    background: transparent;
+    border: none;
+    color: #2563eb;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+QWidget#SignupPage QPushButton#btnBackToLogin:hover {
+    text-decoration: underline;
+}
+

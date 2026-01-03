@@ -1,0 +1,11 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+	<qresource prefix="/">
+		<file>styles/styles.qss</file>
+		<file>Login/login.qss</file>
+		<file>Dashboard/dashboard.qss</file>
+		<file>Settings/settings.qss</file>
+		<file>Signup/signup.qss</file>
+		<file>Settings/ManagePasswords/editpassworddialog.qss</file>
+	</qresource>
+</RCC>

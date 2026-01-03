@@ -1,0 +1,38 @@
+/* ================= LOGIN PAGE ================= */
+QWidget#LoginPage {
+    background-color: #f5f5f7;
+}
+
+/* Login card */
+QWidget#LoginPage QFrame#loginContainer {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    min-height: 430px;
+}
+
+/* Title */
+QWidget#LoginPage QLabel#lblLoginTitle {
+    font-size: 27px;
+    font-weight: 700;
+}
+
+/* Labels */
+QWidget#LoginPage QLabel {
+    color: #2563eb;
+    font-size: 16px;
+}
+
+/* Login button */
+QWidget#LoginPage QPushButton#btnLogin {
+    background-color: #d32f2f;
+    font-size: 20px;
+}
+
+/* Signup link */
+QWidget#LoginPage QPushButton#btnGoToSignup {
+    background: transparent;
+    border: none;
+    color: #2563eb;
+    font-size: 14px;
+}
